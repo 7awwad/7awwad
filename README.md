@@ -48,7 +48,7 @@
 | Project | What it does | Stack |
 | --- | --- | --- |
 | 🎙️ **CampusPilot** | College helpdesk: raise an open palm and the mic starts listening, so students can ask questions hands-free. | `MediaPipe` `Speech recognition` `JavaScript` |
-| 🎮 **[BlackOut](https://github.com/7awwad/BLACKOUT_NOVA-AITM)** | Round 2 of our college event: duels, a QR clue hunt and a final phone call, with a separate organiser dashboard. [Technical notes](https://github.com/7awwad/BLACKOUT_NOVA-AITM/blob/main/docs/TECHNICAL-NOTES.md) | `TypeScript` `React` |
+| 🎮 **[BlackOut](https://github.com/7awwad/BLACKOUT_NOVA-AITM)** | Live college-event game: teams join with a PIN, play Sea Battle, riddles and a car-football shootout, then the power cuts and they hunt QR cards for the winning phone number. [Live site ↗](https://blackout-round-two.vercel.app) | `Next.js` `TypeScript` `Redis` |
 | 🚘 **[Coastline](https://github.com/7awwad/Car_rental-website)** | Car rental DBMS: a public booking site and a staff desk on one SQLite database, with enforced foreign keys and no double bookings. [Live site ↗](https://coastline-rentals.vercel.app) | `Express` `SQLite` `JavaScript` |
 | 👕 **[Virtual try-on](https://github.com/7awwad/project-mrindustries)** | Overlays a garment on a person using pose landmarks (shoulders and hips) and background removal. | `Python` `MediaPipe` `rembg` |
 | 🔐 **[CaseVault](https://github.com/ZephyrusZorro/case-vault)** | Smart India Hackathon team project with case-file revision history and access control. I handled deployment. | `Deployment` |
